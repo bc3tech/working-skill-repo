@@ -23,6 +23,15 @@ Install the core runtime for Codex, GitHub Copilot, and shared agent hosts:
 npx github:Irtechie/working-skill-repo --target all --profile core
 ```
 
+For GitHub Copilot CLI, you can also install this repository as a plugin:
+
+```shell
+copilot plugin install bc3tech/working-skill-repo
+```
+
+Copilot CLI currently warns that direct installs are deprecated and marketplace
+installs will be required in a future release.
+
 Then open a target project in a supported agent and invoke:
 
 ```text
