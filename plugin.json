@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "working-skill-repo",
-  "version": "0.2.0",
+  "name": "working-skills",
+  "version": "1.0.0",
   "description": "Portable KB workflow skills and specialist agents for GitHub Copilot CLI.",
   "repository": "https://github.com/bc3tech/working-skill-repo",
   "license": "MIT",
